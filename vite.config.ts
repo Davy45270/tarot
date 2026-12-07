@@ -15,6 +15,7 @@ export default defineConfig({
         workbox: {
             cacheId: 'opencade-tarot',
             clientsClaim: true,
+            skipWaiting: true,
             cleanupOutdatedCaches: true,
             globPatterns: ['**/*.{html,js,css,png,svg,webmanifest}']
         }
