@@ -1,0 +1,49 @@
+{
+  "name": "opencade-tarot",
+  "version": "0.4.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "lint": "oxlint --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --pool=threads --maxWorkers=2 --coverage",
+    "test:e2e-impact": "node scripts/test-e2e-impact.js",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "simulate": "node dist/simulator/simulate.js",
+    "calibrate": "npm run build && node dist/simulator/calibrate.js",
+    "preview": "vite preview",
+    "dev": "vite --config vite.dev.config.ts",
+    "check:precache": "node scripts/check-precache.js",
+    "check:licenses": "node scripts/check-licenses.js",
+    "merge-compare": "node dist/simulator/merge.js"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.0",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "@vitest/coverage-v8": "5.1.0",
+    "fake-indexeddb": "6.2.8",
+    "fast-check": "4.10.3",
+    "happy-dom": "21.0.4",
+    "oxlint": "1.92.0",
+    "oxlint-tsgolint": "7.0.2006",
+    "typescript": "7.0.2",
+    "vite": "8.3.6",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.0"
+  },
+  "overrides": {
+    "playwright-core": "1.65.0"
+  }
+}

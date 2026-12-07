@@ -1,0 +1,133 @@
+{
+  "seed": "tarot-v04-force",
+  "rounds": 6000,
+  "completed": 5245,
+  "cancelled": {
+    "petitSec": 1,
+    "tousPassent": 755
+  },
+  "contracts": {
+    "petite": 2661,
+    "garde": 2487,
+    "garde-sans": 97,
+    "garde-contre": 0
+  },
+  "violations": {
+    "cardsLost": 0,
+    "duplicates": 0,
+    "illegalAccepted": 0,
+    "blocked": 0,
+    "pointsNot91": 0,
+    "scoreSumNonZero": 0,
+    "replayMismatch": 0
+  },
+  "durationMs": 11076925.636785,
+  "engineMsP50": 0.010305000017979182,
+  "engineMsMax": 2.8023619999985385,
+  "players": 3,
+  "budgets": {},
+  "rotations": 3,
+  "ai": [
+    {
+      "name": "confirme",
+      "level": "confirme",
+      "deals": 6000,
+      "mean": 6.665,
+      "standardDeviation": 86.28620076041514,
+      "takeFrequency": 0.2848333333333333,
+      "successByContract": {
+        "petite": {
+          "takes": 866,
+          "wins": 576,
+          "successPercent": 66.51270207852194
+        },
+        "garde": {
+          "takes": 807,
+          "wins": 719,
+          "successPercent": 89.09541511771995
+        },
+        "garde-sans": {
+          "takes": 36,
+          "wins": 36,
+          "successPercent": 100
+        },
+        "garde-contre": {
+          "takes": 0,
+          "wins": 0,
+          "successPercent": null
+        }
+      },
+      "decisions": 135357,
+      "meanDecisionMs": 81.62826138976244,
+      "p50DecisionMs": 85.53040699999838,
+      "p95DecisionMs": 142.55676599999424,
+      "maxDecisionMs": 154.43318799999997,
+      "scoreMoments": {
+        "n": 6000,
+        "sum": 39990,
+        "sumSquares": 44938384
+      }
+    },
+    {
+      "name": "amateur",
+      "level": "amateur",
+      "deals": 12000,
+      "mean": -3.3325,
+      "standardDeviation": 84.22185648878008,
+      "takeFrequency": 0.2946666666666667,
+      "successByContract": {
+        "petite": {
+          "takes": 1795,
+          "wins": 986,
+          "successPercent": 54.930362116991645
+        },
+        "garde": {
+          "takes": 1680,
+          "wins": 1342,
+          "successPercent": 79.88095238095238
+        },
+        "garde-sans": {
+          "takes": 61,
+          "wins": 61,
+          "successPercent": 100
+        },
+        "garde-contre": {
+          "takes": 0,
+          "wins": 0,
+          "successPercent": null
+        }
+      },
+      "decisions": 270958,
+      "meanDecisionMs": 0.04948006972291846,
+      "p50DecisionMs": 0.045611999987158924,
+      "p95DecisionMs": 0.08117199999833247,
+      "maxDecisionMs": 4.303906999994069,
+      "scoreMoments": {
+        "n": 12000,
+        "sum": -39990,
+        "sumSquares": 85253120
+      }
+    }
+  ],
+  "comparison": {
+    "testedLevel": "confirme",
+    "deals": 6000,
+    "mean": 9.9975,
+    "standardDeviation": 129.44008826412696,
+    "z": 5.982713937076256,
+    "referenceLevel": "amateur",
+    "seatsPerLevel": [
+      1,
+      2
+    ],
+    "confidence95": {
+      "lower": 6.722274024616674,
+      "upper": 13.272725975383327
+    },
+    "moments": {
+      "n": 6000,
+      "sum": 59985,
+      "sumSquares": 101111364
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "state": {
+    "version": 1,
+    "seed": "revue-12",
+    "rng": [3757116701, 3301218657, 3810834530, 1419957331],
+    "rounds": 2,
+    "completed": 0,
+    "dealer": 1,
+    "attempt": 2,
+    "phase": "playing",
+    "turn": 1,
+    "hands": [
+      ["atout:17", "atout:18", "atout:5", "atout:7", "coeur:14", "atout:3", "pique:12", "atout:12", "atout:16", "atout:15", "carreau:6", "coeur:9", "trefle:13", "carreau:1", "pique:6", "trefle:12", "coeur:2"],
+      ["pique:11", "pique:14", "pique:4", "coeur:6", "atout:8", "atout:2", "carreau:7", "coeur:8", "trefle:3", "pique:10", "coeur:1", "pique:5", "carreau:4", "atout:19", "atout:21", "pique:13", "atout:6", "trefle:14"],
+      ["carreau:14", "trefle:7", "carreau:10", "trefle:9", "carreau:2", "pique:3", "atout:13", "carreau:11", "atout:4", "atout:1", "atout:11", "carreau:13", "coeur:13", "carreau:9", "trefle:2", "carreau:12", "atout:9", "atout:14"],
+      ["trefle:10", "carreau:5", "coeur:3", "trefle:8", "carreau:8", "pique:2", "pique:7", "coeur:4", "coeur:11", "coeur:7", "pique:1", "atout:20", "pique:9", "atout:10", "trefle:1", "coeur:5", "trefle:6", "trefle:11"]
+    ],
+    "dog": [],
+    "discard": ["coeur:12", "trefle:4", "pique:8", "trefle:5", "carreau:3", "coeur:10"],
+    "bids": 4,
+    "contract": "garde",
+    "taker": 0,
+    "announced": true,
+    "handfuls": [],
+    "currentTrick": [
+      {
+        "player": 0,
+        "card": "excuse"
+      }
+    ],
+    "tricks": [],
+    "scores": [0, 0, 0, 0],
+    "lastScore": null,
+    "journal": [
+      {
+        "type": "GameCreated",
+        "players": 4,
+        "rounds": 2
+      },
+      {
+        "type": "RoundStarted",
+        "attempt": 1,
+        "dealer": 0
+      },
+      {
+        "type": "CardsDealt",
+        "hands": [
+          ["coeur:14", "coeur:10", "coeur:3", "carreau:12", "trefle:12", "pique:3", "carreau:13", "carreau:5", "carreau:2", "pique:13", "pique:11", "pique:2", "carreau:6", "coeur:4", "carreau:10", "trefle:4", "atout:1", "excuse"],
+          ["trefle:5", "atout:16", "carreau:3", "pique:1", "trefle:1", "pique:12", "trefle:7", "pique:14", "carreau:7", "atout:6", "atout:9", "atout:5", "carreau:9", "atout:14", "coeur:9", "coeur:2", "atout:18", "pique:9"],
+          ["carreau:11", "atout:19", "atout:3", "pique:7", "coeur:7", "coeur:6", "coeur:13", "trefle:2", "atout:20", "coeur:8", "trefle:11", "trefle:6", "pique:8", "carreau:14", "coeur:1", "trefle:14", "pique:10", "atout:8"],
+          ["carreau:1", "carreau:4", "coeur:11", "trefle:10", "coeur:12", "pique:6", "trefle:9", "atout:12", "atout:13", "pique:5", "atout:11", "atout:10", "atout:15", "trefle:3", "coeur:5", "trefle:8", "atout:4", "atout:7"]
+        ],
+        "dog": ["atout:2", "atout:17", "pique:4", "atout:21", "carreau:8", "trefle:13"]
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 1,
+        "bid": "pass"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 2,
+        "bid": "pass"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 3,
+        "bid": "pass"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 0,
+        "bid": "pass"
+      },
+      {
+        "type": "RoundCancelled",
+        "reason": "tous-passent"
+      },
+      {
+        "type": "RoundStarted",
+        "attempt": 2,
+        "dealer": 1
+      },
+      {
+        "type": "CardsDealt",
+        "hands": [
+          ["atout:17", "atout:18", "coeur:12", "trefle:4", "pique:8", "trefle:5", "atout:5", "atout:7", "carreau:3", "excuse", "coeur:10", "coeur:14", "atout:3", "pique:12", "atout:12", "atout:16", "atout:15", "carreau:6"],
+          ["pique:11", "pique:14", "pique:4", "coeur:6", "atout:8", "atout:2", "carreau:7", "coeur:8", "trefle:3", "pique:10", "coeur:1", "pique:5", "carreau:4", "atout:19", "atout:21", "pique:13", "atout:6", "trefle:14"],
+          ["carreau:14", "trefle:7", "carreau:10", "trefle:9", "carreau:2", "pique:3", "atout:13", "carreau:11", "atout:4", "atout:1", "atout:11", "carreau:13", "coeur:13", "carreau:9", "trefle:2", "carreau:12", "atout:9", "atout:14"],
+          ["trefle:10", "carreau:5", "coeur:3", "trefle:8", "carreau:8", "pique:2", "pique:7", "coeur:4", "coeur:11", "coeur:7", "pique:1", "atout:20", "pique:9", "atout:10", "trefle:1", "coeur:5", "trefle:6", "trefle:11"]
+        ],
+        "dog": ["coeur:9", "trefle:13", "carreau:1", "pique:6", "trefle:12", "coeur:2"]
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 2,
+        "bid": "pass"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 3,
+        "bid": "pass"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 0,
+        "bid": "garde"
+      },
+      {
+        "type": "BidSubmitted",
+        "player": 1,
+        "bid": "pass"
+      },
+      {
+        "type": "ContractSelected",
+        "player": 0,
+        "contract": "garde"
+      },
+      {
+        "type": "DogRevealed",
+        "cards": ["coeur:9", "trefle:13", "carreau:1", "pique:6", "trefle:12", "coeur:2"]
+      },
+      {
+        "type": "DiscardValidated",
+        "player": 0,
+        "trumps": []
+      },
+      {
+        "type": "SlamDeclared",
+        "player": 0
+      },
+      {
+        "type": "CardPlayed",
+        "player": 0,
+        "card": "excuse"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "type": "bid",
+      "player": 1,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 2,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 3,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 0,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 2,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 3,
+      "bid": "pass"
+    },
+    {
+      "type": "bid",
+      "player": 0,
+      "bid": "garde"
+    },
+    {
+      "type": "bid",
+      "player": 1,
+      "bid": "pass"
+    },
+    {
+      "type": "discard",
+      "player": 0,
+      "cards": ["coeur:12", "trefle:4", "pique:8", "trefle:5", "carreau:3", "coeur:10"]
+    },
+    {
+      "type": "slam",
+      "player": 0,
+      "announce": true
+    },
+    {
+      "type": "play",
+      "player": 0,
+      "card": "excuse"
+    }
+  ],
+  "memories": [
+    [1818726299, 41976694, 1996345898, 2747471844],
+    [1019313855, 2189513094, 1064623454, 11090098],
+    [2732019516, 2076670990, 3599055189, 4221665696],
+    [3737181912, 1767282128, 3718608840, 1000744875]
+  ],
+  "acknowledged": 17,
+  "discardSelection": []
+}

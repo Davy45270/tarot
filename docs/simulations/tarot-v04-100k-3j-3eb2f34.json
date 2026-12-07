@@ -1,0 +1,109 @@
+{
+  "seed": "tarot-v04-100k",
+  "rounds": 100000,
+  "completed": 258890,
+  "cancelled": {
+    "petitSec": 36,
+    "tousPassent": 41110
+  },
+  "contracts": {
+    "petite": 124868,
+    "garde": 128042,
+    "garde-sans": 5899,
+    "garde-contre": 81
+  },
+  "violations": {
+    "cardsLost": 0,
+    "duplicates": 0,
+    "illegalAccepted": 0,
+    "blocked": 0,
+    "pointsNot91": 0,
+    "scoreSumNonZero": 0,
+    "replayMismatch": 0
+  },
+  "durationMs": 564175.0719539999,
+  "engineMsP50": 0.003931999992346391,
+  "engineMsMax": 1.9152710000053048,
+  "players": 3,
+  "budgets": {},
+  "rotations": 3,
+  "ai": [
+    {
+      "name": "amateur",
+      "level": "amateur",
+      "deals": 300000,
+      "mean": 12.334836666666666,
+      "standardDeviation": 85.85779301305922,
+      "takeFrequency": 0.28402666666666665,
+      "successByContract": {
+        "petite": {
+          "takes": 42632,
+          "wins": 27763,
+          "successPercent": 65.12244323512854
+        },
+        "garde": {
+          "takes": 41160,
+          "wins": 36271,
+          "successPercent": 88.12196307094267
+        },
+        "garde-sans": {
+          "takes": 1401,
+          "wins": 1390,
+          "successPercent": 99.214846538187
+        },
+        "garde-contre": {
+          "takes": 15,
+          "wins": 15,
+          "successPercent": 100
+        }
+      },
+      "decisions": 6687084,
+      "meanDecisionMs": 0.020450805196252992,
+      "p50DecisionMs": 0.01875099999597296,
+      "p95DecisionMs": 0.03552100001252256,
+      "maxDecisionMs": 3.0713120000000345
+    },
+    {
+      "name": "debutant",
+      "level": "debutant",
+      "deals": 600000,
+      "mean": -6.167418333333333,
+      "standardDeviation": 85.21010012180675,
+      "takeFrequency": 0.28947,
+      "successByContract": {
+        "petite": {
+          "takes": 82236,
+          "wins": 38063,
+          "successPercent": 46.285081959239264
+        },
+        "garde": {
+          "takes": 86882,
+          "wins": 60341,
+          "successPercent": 69.45167008125964
+        },
+        "garde-sans": {
+          "takes": 4498,
+          "wins": 4041,
+          "successPercent": 89.8399288572699
+        },
+        "garde-contre": {
+          "takes": 66,
+          "wins": 66,
+          "successPercent": 100
+        }
+      },
+      "decisions": 13378503,
+      "meanDecisionMs": 0.01523035287624791,
+      "p50DecisionMs": 0.016400999971665442,
+      "p95DecisionMs": 0.03309799999988172,
+      "maxDecisionMs": 3.2529869999852963
+    }
+  ],
+  "comparison": {
+    "testedLevel": "amateur",
+    "deals": 100000,
+    "mean": 18.502255,
+    "standardDeviation": 42.68925697574961,
+    "z": 137.0585289935497
+  }
+}

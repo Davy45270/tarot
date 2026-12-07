@@ -1,0 +1,10 @@
+export { createGame, applyAction, getLegalActions, calculateScore } from './game.js';
+export type { GameConfig, GameState, Action, ActionResult, Rounds } from './game.js';
+export type { GameEvent } from './events.js';
+export type { RoundScore } from './scoring.js';
+export type { Card } from './cards.js';
+export type { PlayerId } from './variants.js';
+export { replay } from './replay.js';
+export { getPlayerView, type PlayerView } from './view.js';
+export { variant, type PlayerCount } from './variants.js';
+export { campOf } from './camps.js';

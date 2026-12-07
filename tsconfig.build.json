@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "noEmitOnError": true,
+    "types": [
+      "node"
+    ],
+    "outDir": "dist",
+    "rootDir": ".",
+    "declaration": true,
+    "lib": [
+      "ES2022"
+    ]
+  },
+  "include": [
+    "src/engine",
+    "src/ai",
+    "simulator"
+  ],
+  "exclude": [
+    "src/ai/workers/client.ts",
+    "src/ai/workers/worker.ts"
+  ]
+}

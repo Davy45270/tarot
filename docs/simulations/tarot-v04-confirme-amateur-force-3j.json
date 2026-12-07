@@ -1,0 +1,261 @@
+{
+  "seed": "tarot-v04-force",
+  "rounds": 3000,
+  "completed": 2622,
+  "cancelled": {
+    "petitSec": 0,
+    "tousPassent": 378
+  },
+  "contracts": {
+    "petite": 1324,
+    "garde": 1252,
+    "garde-sans": 46,
+    "garde-contre": 0
+  },
+  "violations": {
+    "cardsLost": 0,
+    "duplicates": 0,
+    "illegalAccepted": 0,
+    "blocked": 0,
+    "pointsNot91": 0,
+    "scoreSumNonZero": 0,
+    "replayMismatch": 0
+  },
+  "durationMs": 6345577.2272580005,
+  "engineMsP50": 0.016622000141069293,
+  "engineMsMax": 11.631838000030257,
+  "players": 3,
+  "budgets": {},
+  "rotations": 3,
+  "ai": [
+    {
+      "name": "confirme",
+      "level": "confirme",
+      "deals": 3000,
+      "mean": 6.386666666666667,
+      "standardDeviation": 86.37061897556497,
+      "takeFrequency": 0.29033333333333333,
+      "successByContract": {
+        "petite": {
+          "takes": 447,
+          "wins": 285,
+          "successPercent": 63.758389261744966
+        },
+        "garde": {
+          "takes": 406,
+          "wins": 363,
+          "successPercent": 89.4088669950739
+        },
+        "garde-sans": {
+          "takes": 18,
+          "wins": 18,
+          "successPercent": 100
+        },
+        "garde-contre": {
+          "takes": 0,
+          "wins": 0,
+          "successPercent": null
+        }
+      },
+      "decisions": 67699,
+      "meanDecisionMs": 93.44167690948099,
+      "p50DecisionMs": 119.61390100000426,
+      "p95DecisionMs": 142.58305600006133,
+      "maxDecisionMs": 153.51387599999998,
+      "breakdown": {
+        "bidding": {
+          "byContract": {
+            "petite": {
+              "takes": 447,
+              "wins": 285,
+              "successPercent": 63.758389261744966,
+              "takeFrequency": 0.149
+            },
+            "garde": {
+              "takes": 406,
+              "wins": 363,
+              "successPercent": 89.4088669950739,
+              "takeFrequency": 0.13533333333333333
+            },
+            "garde-sans": {
+              "takes": 18,
+              "wins": 18,
+              "successPercent": 100,
+              "takeFrequency": 0.006
+            },
+            "garde-contre": {
+              "takes": 0,
+              "wins": 0,
+              "successPercent": null,
+              "takeFrequency": 0
+            }
+          },
+          "passes": 2103,
+          "meanTakenHandValue": 39.61308840413318,
+          "meanPassedHandValue": 23.867332382310984,
+          "meanScore": 80.56946039035591
+        },
+        "discard": {
+          "count": 853,
+          "meanCardPoints": 8.456037514654161,
+          "meanCreatedVoids": 1.0679953106682298,
+          "meanUnguardedHonors": 0.008206330597889801
+        },
+        "takerPlay": {
+          "meanMargin": 8.051090700344432,
+          "meanTricksWon": 11.360505166475315,
+          "petitAuBoutWon": 16,
+          "petitAuBoutLost": 5
+        },
+        "defense": {
+          "count": 1751,
+          "meanScore": -29.135351227869787,
+          "meanCampCardPoints": 41.642775556824674,
+          "capturedPetit": 69
+        },
+        "scoreContribution": {
+          "takingTotal": 70176,
+          "defendingTotal": -51016,
+          "takingPerDeal": 23.392,
+          "defendingPerDeal": -17.005333333333333
+        },
+        "errors": {
+          "total": 0,
+          "eligiblePlays": 54590,
+          "playErrors": 0,
+          "playErrorPercent": 0
+        }
+      },
+      "scoreMoments": {
+        "n": 3000,
+        "sum": 19160,
+        "sumSquares": 22502020
+      }
+    },
+    {
+      "name": "amateur",
+      "level": "amateur",
+      "deals": 6000,
+      "mean": -3.1933333333333334,
+      "standardDeviation": 84.05601677188585,
+      "takeFrequency": 0.29183333333333333,
+      "successByContract": {
+        "petite": {
+          "takes": 877,
+          "wins": 478,
+          "successPercent": 54.50399087799316
+        },
+        "garde": {
+          "takes": 846,
+          "wins": 680,
+          "successPercent": 80.37825059101655
+        },
+        "garde-sans": {
+          "takes": 28,
+          "wins": 28,
+          "successPercent": 100
+        },
+        "garde-contre": {
+          "takes": 0,
+          "wins": 0,
+          "successPercent": null
+        }
+      },
+      "decisions": 135424,
+      "meanDecisionMs": 0.06367179723686806,
+      "p50DecisionMs": 0.055453999986639246,
+      "p95DecisionMs": 0.11656400002539158,
+      "maxDecisionMs": 8.767950000008568,
+      "breakdown": {
+        "bidding": {
+          "byContract": {
+            "petite": {
+              "takes": 877,
+              "wins": 478,
+              "successPercent": 54.50399087799316,
+              "takeFrequency": 0.14616666666666667
+            },
+            "garde": {
+              "takes": 846,
+              "wins": 680,
+              "successPercent": 80.37825059101655,
+              "takeFrequency": 0.141
+            },
+            "garde-sans": {
+              "takes": 28,
+              "wins": 28,
+              "successPercent": 100,
+              "takeFrequency": 0.004666666666666667
+            },
+            "garde-contre": {
+              "takes": 0,
+              "wins": 0,
+              "successPercent": null,
+              "takeFrequency": 0
+            }
+          },
+          "passes": 4186,
+          "meanTakenHandValue": 39.61336379211879,
+          "meanPassedHandValue": 23.915611562350694,
+          "meanScore": 58.270702455739574
+        },
+        "discard": {
+          "count": 1723,
+          "meanCardPoints": 8.403366221706326,
+          "meanCreatedVoids": 1.0377248984329657,
+          "meanUnguardedHonors": 0.00812536273940801
+        },
+        "takerPlay": {
+          "meanMargin": 5.179040548258138,
+          "meanTricksWon": 11.303826384922901,
+          "petitAuBoutWon": 97,
+          "petitAuBoutLost": 24
+        },
+        "defense": {
+          "count": 3493,
+          "meanScore": -34.69567706842256,
+          "meanCampCardPoints": 40.69324363011738,
+          "capturedPetit": 91
+        },
+        "scoreContribution": {
+          "takingTotal": 102032,
+          "defendingTotal": -121192,
+          "takingPerDeal": 17.005333333333333,
+          "defendingPerDeal": -20.198666666666668
+        },
+        "errors": {
+          "total": 0,
+          "eligiblePlays": 107829,
+          "playErrors": 0,
+          "playErrorPercent": 0
+        }
+      },
+      "scoreMoments": {
+        "n": 6000,
+        "sum": -19160,
+        "sumSquares": 42453668
+      }
+    }
+  ],
+  "comparison": {
+    "testedLevel": "confirme",
+    "deals": 3000,
+    "mean": 9.58,
+    "standardDeviation": 129.57752651775493,
+    "z": 4.0494538226738825,
+    "referenceLevel": "amateur",
+    "seatsPerLevel": [
+      1,
+      2
+    ],
+    "confidence95": {
+      "lower": 4.943212931367181,
+      "upper": 14.216787068632819
+    },
+    "moments": {
+      "n": 3000,
+      "sum": 28740,
+      "sumSquares": 50629545
+    }
+  }
+}
