@@ -421,6 +421,15 @@ ol.score-ranking li {
     transform: translate(-50%, -50%);
 }
 .trick svg, .hand svg { display: block; width: 100%; }
+.trick-name {
+    /* Qui a posé la carte : le nom reste DANS la carte, sans changer la place du pli. */
+    position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%);
+    max-width: calc(100% - 4px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    background: #102f2d; color: #fff; border: 1px solid var(--gold); border-radius: 4px;
+    padding: 0 .3rem; font-size: .7rem; line-height: 1.3; font-weight: 600;
+}
+.trick .south .trick-name { background: var(--gold); color: #102f2d; }
+.table-5 .trick-name { font-size: .6rem; padding: 0 .15rem; }
 .trick .north { left: 50%; top: max(25%, var(--half-card-height)); }
 .trick .south { left: 50%; top: calc(100% - var(--half-card-height)); z-index: 1; }
 .trick .east { left: 74%; top: 50%; }

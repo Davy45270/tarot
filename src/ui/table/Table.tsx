@@ -177,7 +177,7 @@ export function Table({ saving, view, notice, discard, selectDiscard, submit, co
                 </div>;
             })}
             <div className={`trick${finishedTrick && !instant ? ` collect-${positions[finishedTrick.winner]}` : ''}`}>
-                {plays.map(({ player, card }) => <div key={player} className={positions[player]} data-joueur={player}><CardArt card={card}/></div>)}
+                {plays.map(({ player, card }) => <div key={player} className={positions[player]} data-joueur={player}><CardArt card={card}/><span className="trick-name">{names[player]}</span></div>)}
             </div>
             {finishedTrick && <p className="trick-result" role="status">Pli remporté par {names[finishedTrick.winner]}</p>}
             {event && !finishedTrick && <div className="notice" role="status">
